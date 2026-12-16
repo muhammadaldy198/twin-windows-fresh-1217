@@ -211,6 +211,7 @@ function tick(now) {
   requestAnimationFrame(tick);
 }
 
+document.title = 'Twin Windows — 8 scenes, 96 differences';
 const params = new URLSearchParams(location.search);
 startScene(Number(params.get('scene') || 0));
 const demoFound = Math.min(11, Math.max(0, Number(params.get('found') || 0)));
