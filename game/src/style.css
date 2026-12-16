@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:#f7f3e8;font-family:Georgia,'Times New Roman',serif}
+#app{max-width:1220px;margin:0 auto;padding:18px}
+header{display:flex;justify-content:space-between;align-items:end;gap:20px}
+h1{font-size:44px;line-height:1;margin:0;letter-spacing:.02em}
+#sceneName{margin:6px 0 0;color:#ffd166;font-size:20px}
+.hud{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;font-family:Arial,sans-serif}
+.hud span,.hud strong{background:#1d2a44;border:1px solid #40557a;border-radius:999px;padding:9px 14px}
+.hud strong{background:#ffd166;color:#172033;border-color:#ffd166}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+figure{margin:0}
+canvas{display:block;width:100%;height:auto;background:#87b5d6;border:5px solid #f7f3e8;border-radius:18px;box-shadow:0 16px 40px #0008;cursor:crosshair}
+figcaption{text-align:center;padding:8px;color:#cbd5e1;font-family:Arial,sans-serif}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;font-family:Arial,sans-serif}
+button{border:0;border-radius:999px;padding:11px 18px;background:#ef476f;color:white;font-weight:700;cursor:pointer}
+button:hover{filter:brightness(1.12)}
+#message{color:#ffe8a3}
+footer{text-align:center;color:#94a3b8;padding:16px;font-family:Arial,sans-serif}
+@media(max-width:760px){.boards{grid-template-columns:1fr}header{align-items:start;flex-direction:column}h1{font-size:34px}}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twin Windows — Spot the Difference</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <div>
+      <h1>Twin Windows</h1>
+      <p id="sceneName">Harbour Dawn</p>
+    </div>
+    <div class="hud" aria-label="Game status">
+      <span id="foundCount">Found 0</span>
+      <strong id="remainingCount">12 left</strong>
+      <span id="timer">03:00</span>
+      <span id="score">Score 0</span>
+    </div>
+  </header>
+  <section class="boards" aria-label="Two nearly identical pictures">
+    <figure>
+      <canvas id="leftBoard" width="560" height="420"></canvas>
+      <figcaption>Original</figcaption>
+    </figure>
+    <figure>
+      <canvas id="rightBoard" width="560" height="420"></canvas>
+      <figcaption>Changed copy — click a difference</figcaption>
+    </figure>
+  </section>
+  <nav class="controls">
+    <button id="hintButton" type="button">Hint (H)</button>
+    <button id="nextButton" type="button">Next scene (N)</button>
+    <button id="restartButton" type="button">Restart (R)</button>
+    <span id="message" role="status">Find every change before the clock runs out.</span>
+  </nav>
+  <footer>8 scenes · 96 differences · mouse or touch · keyboard H / N / R</footer>
+</main>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
